@@ -1,4 +1,16 @@
 room,day,start,end
 A12,Monday,10,12
 A12,Monday,12,14
-B3,Tuesday,9,11
+A12,Monday,15,18
+A12,Tuesday,8,12
+A12,Friday,9,13
+B3,Wednesday,9,11
+B3,Wednesday,8,20
+B3,Thursday,18,20
+C4,Monday,12,15
+C4,Monday,15,17
+C4,Monday,18,20
+C4,Tuesday,8,20
+D1,Wednesday,10,15
+D1,Thursday,14,19
+D1,Saturday,12,15
